@@ -1,51 +1,135 @@
-PartyJoy
-繁體中文
-English
-隱私權政策
-Privacy
-PartyJoy 遊戲支援
-English
-多人連線
-AirPlay
-賽道解鎖
-回復購買
-pocketdeck.studio@gmail.com
-來信請附裝置型號、系統與遊戲版本，以及發生問題前的操作。請勿附上密碼、付款卡資料、房間 PIN 或 QR Code。
-找不到朋友的房間，或一直等候同步？
-請所有玩家使用相同版本的 PartyJoy，連上同一個允許裝置互相通訊的私人 Wi-Fi。在「設定」的「隱私權與安全性」中，確認已允許 PartyJoy 存取「區域網路」。訪客網路可能會隔離裝置。
-讓房主開房後，掃描房間 QR Code，或在附近房間清單選擇房間並輸入四碼 PIN。手動加入不需要相機。若 PIN 嘗試過多，請等 30 秒再試。若核對碼不符，請返回並重新掃描房主的 QR Code。
-請等所有裝置同步完成再開賽。若出現版本不相容提示，請更新 App，或請房主改選每位玩家都支援的賽道、車款與人數。
-如何在電視上分屏？
-用 iPhone 開房時，最多六人可以各自在手機上全螢幕比賽。一般鏡像會顯示房主的手機畫面。只有 AirPlay 建立獨立外接畫面時，電視才會為多人顯示追車視角分屏，手機則顯示儀表與控制器。
-若外接畫面中途斷開，比賽會暫停。請房主按「繼續」，每位玩家就能回到自己的手機畫面，保留座位與進度。
-哪些賽道需要購買？
-以下購買說明適用於 iPhone 和 iPad 版 1.2.0。山嶺環道免費。「全賽道擴充包」一次買斷，永久解鎖海岸公路、霓虹夜城、巔峰賽道、雪松環道及三站大獎賽。價格以 App Store 購買畫面為準。
-房主已購買，朋友就能免費加入該局。朋友若要單機遊玩或自行開房跑付費賽道，需另外擁有擴充包。
-買過卻仍看到鎖頭？
-請連上網際網路，用原購買的 Apple 帳號登入 App Store。開啟「選賽道與車款」，點選上鎖的賽道，再點「回復購買」。若賽道已解鎖，就不需要再操作。
-如果畫面顯示等待核准，請先確認家庭購買要求的狀態。若 Apple 已扣款仍無法解鎖，請來信 pocketdeck.studio@gmail.com，不用再次購買。
-隱私權政策
-回到上方
-PartyJoy Support
-繁體中文
-Multiplayer
-AirPlay
-Circuits
-Restore purchases
-pocketdeck.studio@gmail.com
-Include your device model, OS and game versions, and the steps that led to the issue. Leave out passwords, payment card details, room PINs and QR codes.
-Can’t find a room or waiting for sync?
-Use the same PartyJoy version on every device. Connect to the same private Wi-Fi network and allow PartyJoy under Settings → Privacy & Security → Local Network. Guest networks may prevent devices from communicating.
-Once the host opens the room, scan its QR code or select a nearby room and enter the four-digit PIN. Joining manually does not require a camera. After too many PIN attempts, wait 30 seconds. If verification codes differ, go back and scan the host’s QR code again.
-Wait for everyone to sync before starting. If a device is incompatible, update the app or ask the host to choose a track, car and player count supported by everyone.
-How do we race on a TV?
-When an iPhone hosts, up to six players can race with individual full-screen phone views. Mirroring shows the host’s phone screen. For split-screen racing, use AirPlay with an independent external display. The TV shows chase views while phones show gauges and controls.
-If the external display disconnects, the race pauses. Resume on the host to return to individual phone screens with seats and progress intact.
-Which circuits are included?
-These purchase instructions apply to version 1.2.0 for iPhone and iPad. Alpine Circuit is free. The one-time Full Circuit Pack permanently unlocks Coast Highway, Neon City, Summit Circuit, Cedar Circuit and the three-round Grand Prix. Check the App Store purchase sheet for your local price.
-Friends can join a pack owner’s race for free. They need their own pack to host a paid circuit or race on it solo.
-Already paid but still locked?
-Connect to the internet and sign in to the App Store with the Apple Account used for the purchase. Open Track & car, select a locked circuit and tap Restore purchases. If the circuits are already unlocked, you’re all set.
-If approval is pending, check the family purchase request. If Apple charged you and the circuits remain locked, email pocketdeck.studio@gmail.com before attempting another purchase.
-Privacy Policy
-Back to support
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PartyJoy · 遊戲支援 / Game Support</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --paper: #f7f8fc;
+  --ink: #151c34;
+  --muted: #515d77;
+  --line: #d9dfed;
+  --link: #3738ac;
+  --panel: #e9ecfc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #101526;
+    --ink: #f3f6ff;
+    --muted: #b4c0d9;
+    --line: #333e5a;
+    --link: #83eddc;
+    --panel: #1d2640;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1.05rem/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+header { background: #181e43; color: white; border-bottom: .25rem solid #53e4d1; }
+.bar, main { width: min(100% - 2.5rem, 46rem); margin-inline: auto; }
+.bar, nav { display: flex; flex-wrap: wrap; gap: .25rem 1.2rem; align-items: center; }
+.bar { justify-content: space-between; padding-block: .8rem; }
+strong { font-size: 1.4rem; font-weight: 850; letter-spacing: -.04em; }
+strong::before {
+  content: ""; display: inline-block; width: .35rem; height: 1.05rem;
+  transform: skew(-20deg); background: #53e4d1; margin: 0 1.35rem 0 .2rem;
+  box-shadow: .47rem 0 #abb4ff, .94rem 0 #ffd166;
+}
+a { color: var(--link); text-underline-offset: .22em; text-decoration-thickness: .08em; }
+a:hover { text-decoration-thickness: .15em; }
+a:focus-visible { outline: .18rem solid currentColor; outline-offset: .18rem; }
+nav a { display: inline-block; font-size: .96rem; padding: .58rem 0; min-height: 44px; }
+header a { color: white; }
+main { padding-bottom: 5rem; }
+article { padding-top: 2.1rem; }
+article + article { margin-top: 2.5rem; border-top: 2px solid var(--line); }
+h1, h2 { line-height: 1.35; text-wrap: balance; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.8rem); letter-spacing: -.04em; }
+h2 { margin: 2rem 0 .65rem; font-size: 1.35rem; }
+p { margin: .5rem 0 1rem; }
+.subtitle { color: var(--muted); font-size: .95rem; }
+.contact { border-radius: 1rem; padding: 1rem 1.25rem; background: var(--panel); }
+.contact p { margin: .35rem 0; }
+.contact a { font-weight: 650; }
+article nav { border-bottom: 1px solid var(--line); margin: 1rem 0 1.5rem; }
+[id] { scroll-margin-top: 1.2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <strong>PartyJoy</strong>
+      <nav aria-label="語言與頁面">
+        <a href="#zh">繁體中文</a>
+        <a href="#en" lang="en">English</a>
+        <a href="index.html#zh">隱私權政策</a><a href="index.html#en" lang="en">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article id="zh">
+      <h1>PartyJoy 遊戲支援</h1>
+      <nav>
+        <a href="#en" lang="en">English</a>
+        <a href="#room">多人連線</a>
+        <a href="#tv">AirPlay</a>
+        <a href="#pack">賽道解鎖</a>
+        <a href="#restore">回復購買</a>
+      </nav>
+      <div class="contact">
+        <a href="mailto:pocketdeck.studio@gmail.com">pocketdeck.studio@gmail.com</a>
+        <p>來信請附裝置型號、系統與遊戲版本，以及發生問題前的操作。請勿附上密碼、付款卡資料、房間 PIN 或 QR Code。</p>
+      </div>
+      <h2 id="room">找不到朋友的房間，或一直等候同步？</h2>
+      <p>請所有玩家使用相同版本的 PartyJoy，連上同一個允許裝置互相通訊的私人 Wi-Fi。在「設定」的「隱私權與安全性」中，確認已允許 PartyJoy 存取「區域網路」。訪客網路可能會隔離裝置。</p>
+      <p>讓房主開房後，掃描房間 QR Code，或在附近房間清單選擇房間並輸入四碼 PIN。手動加入不需要相機。若 PIN 嘗試過多，請等 30 秒再試。若核對碼不符，請返回並重新掃描房主的 QR Code。</p>
+      <p>請等所有裝置同步完成再開賽。若出現版本不相容提示，請更新 App，或請房主改選每位玩家都支援的賽道、車款與人數。</p>
+      <h2 id="tv">如何在電視上分屏？</h2>
+      <p>用 iPhone 開房時，最多六人可以各自在手機上全螢幕比賽。一般鏡像會顯示房主的手機畫面。只有 AirPlay 建立獨立外接畫面時，電視才會為多人顯示追車視角分屏，手機則顯示儀表與控制器。</p>
+      <p>若外接畫面中途斷開，比賽會暫停。請房主按「繼續」，每位玩家就能回到自己的手機畫面，保留座位與進度。</p>
+      <h2 id="pack">哪些賽道需要購買？</h2>
+      <p>以下購買說明適用於 iPhone 和 iPad 版 1.2.0。山嶺環道免費。「全賽道擴充包」一次買斷，永久解鎖海岸公路、霓虹夜城、巔峰賽道、雪松環道及三站大獎賽。價格以 App Store 購買畫面為準。</p>
+      <p>房主已購買，朋友就能免費加入該局。朋友若要單機遊玩或自行開房跑付費賽道，需另外擁有擴充包。</p>
+      <h2 id="restore">買過卻仍看到鎖頭？</h2>
+      <p>請連上網際網路，用原購買的 Apple 帳號登入 App Store。開啟「選賽道與車款」，點選上鎖的賽道，再點「回復購買」。若賽道已解鎖，就不需要再操作。</p>
+      <p>如果畫面顯示等待核准，請先確認家庭購買要求的狀態。若 Apple 已扣款仍無法解鎖，請來信 <a href="mailto:pocketdeck.studio@gmail.com">pocketdeck.studio@gmail.com</a>，不用再次購買。</p>
+      <nav><a href="index.html#zh">隱私權政策</a><a href="#zh">回到上方</a></nav>
+    </article>
+    <article id="en" lang="en">
+      <h1>PartyJoy Support</h1>
+      <nav>
+        <a href="#zh" lang="zh-Hant">繁體中文</a>
+        <a href="#room-en">Multiplayer</a>
+        <a href="#tv-en">AirPlay</a>
+        <a href="#pack-en">Circuits</a>
+        <a href="#restore-en">Restore purchases</a>
+      </nav>
+      <div class="contact">
+        <a href="mailto:pocketdeck.studio@gmail.com">pocketdeck.studio@gmail.com</a>
+        <p>Include your device model, OS and game versions, and the steps that led to the issue. Leave out passwords, payment card details, room PINs and QR codes.</p>
+      </div>
+      <h2 id="room-en">Can’t find a room or waiting for sync?</h2>
+      <p>Use the same PartyJoy version on every device. Connect to the same private Wi-Fi network and allow PartyJoy under Settings → Privacy &amp; Security → Local Network. Guest networks may prevent devices from communicating.</p>
+      <p>Once the host opens the room, scan its QR code or select a nearby room and enter the four-digit PIN. Joining manually does not require a camera. After too many PIN attempts, wait 30 seconds. If verification codes differ, go back and scan the host’s QR code again.</p>
+      <p>Wait for everyone to sync before starting. If a device is incompatible, update the app or ask the host to choose a track, car and player count supported by everyone.</p>
+      <h2 id="tv-en">How do we race on a TV?</h2>
+      <p>When an iPhone hosts, up to six players can race with individual full-screen phone views. Mirroring shows the host’s phone screen. For split-screen racing, use AirPlay with an independent external display. The TV shows chase views while phones show gauges and controls.</p>
+      <p>If the external display disconnects, the race pauses. Resume on the host to return to individual phone screens with seats and progress intact.</p>
+      <h2 id="pack-en">Which circuits are included?</h2>
+      <p>These purchase instructions apply to version 1.2.0 for iPhone and iPad. Alpine Circuit is free. The one-time Full Circuit Pack permanently unlocks Coast Highway, Neon City, Summit Circuit, Cedar Circuit and the three-round Grand Prix. Check the App Store purchase sheet for your local price.</p>
+      <p>Friends can join a pack owner’s race for free. They need their own pack to host a paid circuit or race on it solo.</p>
+      <h2 id="restore-en">Already paid but still locked?</h2>
+      <p>Connect to the internet and sign in to the App Store with the Apple Account used for the purchase. Open Track &amp; car, select a locked circuit and tap Restore purchases. If the circuits are already unlocked, you’re all set.</p>
+      <p>If approval is pending, check the family purchase request. If Apple charged you and the circuits remain locked, email <a href="mailto:pocketdeck.studio@gmail.com">pocketdeck.studio@gmail.com</a> before attempting another purchase.</p>
+      <nav><a href="index.html#en">Privacy Policy</a><a href="#en">Back to support</a></nav>
+    </article>
+  </main>
+</body>
+</html>
